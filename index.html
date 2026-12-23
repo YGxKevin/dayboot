@@ -29,6 +29,18 @@ h2{margin:0 0 12px;font-size:26px;line-height:1.3;color:var(--yel)}
 h3{margin:28px 0 4px;font-size:19px}
 p{margin:0 0 12px}ul{margin:0;padding-left:1.3em}li{margin:6px 0}
 .d{color:var(--dim);font-size:15px}
+.g{list-style:none;padding:0;margin:12px 0 16px;display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:20px 14px}
+.g li{margin:0;font-size:16px;line-height:1.5}
+.g b{color:var(--yel);margin-right:8px}
+.g{align-items:end}
+.p{height:178px;margin-top:8px;padding:14px;background:#000;border:2px solid var(--line);border-radius:18px;display:flex;flex-direction:column;justify-content:center;gap:10px;font-size:15px;font-weight:600;line-height:1.2;overflow:hidden}
+.c{display:flex;align-items:center;gap:9px;min-height:40px;padding:0 13px;background:#2c2c2e;border-radius:18px;color:#fff}
+.c u{margin-left:auto;color:#98989f;text-decoration:none}
+.c s{display:block;height:9px;width:var(--n,80px);border-radius:9px;background:#48484a}
+.c i{width:26px;height:26px;border-radius:50%;background:#8e8e93;flex:none}.c img{width:24px;height:24px;border-radius:6px}
+.o{outline:3px solid var(--yel);outline-offset:3px;border-radius:0}
+.t{margin-left:auto;width:46px;height:28px;border-radius:28px;background:#30d158;position:relative}.t:after{content:"";position:absolute;right:2px;top:2px;width:24px;height:24px;border-radius:50%;background:#fff}
+.a{background:var(--panel);border-color:var(--yel);border-radius:0;color:var(--txt)}.a .c{background:none;border-radius:0;border-bottom:2px dotted var(--line);padding:0 6px;color:var(--txt)}.a .o{border-bottom-color:transparent}
 </style>
 </head>
 <body>
@@ -43,11 +55,24 @@ p{margin:0 0 12px}ul{margin:0;padding-left:1.3em}li{margin:6px 0}
 <h2>支援</h2>
 <p>使用上有問題，或想回報錯誤，請寫信到 <a href="mailto:jarvischien@gmail.com?subject=DAYBOOT">jarvischien@gmail.com</a>。附上裝置型號和 iOS 版本，會比較快找到原因。</p>
 <h3>取消訂閱</h3>
-<p>iPhone 或 iPad 的「設定」→ 最上面你的名字 →「訂閱項目」→ DAYBOOT。也可以在 App 的設定選單按「訂閱」→「管理訂閱」。</p>
+<ol class="g">
+<li><b>1</b>打開「設定」，點你的名字<div class="p" aria-hidden="true"><div class="c o"><i></i><span>你的名字</span><u>›</u></div><div class="c"><s style="--n:110px"></s></div><div class="c"><s style="--n:70px"></s></div></div></li>
+<li><b>2</b>點「訂閱項目」<div class="p" aria-hidden="true"><div class="c"><s style="--n:80px"></s></div><div class="c o"><span>訂閱項目</span><u>›</u></div><div class="c"><s style="--n:100px"></s></div></div></li>
+<li><b>3</b>點 DAYBOOT<div class="p" aria-hidden="true"><div class="c"><s style="--n:90px"></s></div><div class="c o"><img src="icon.png" alt=""><span>DAYBOOT</span><u>›</u></div></div></li>
+</ol>
 <h3>換手機或重裝後，訂閱不見了</h3>
-<p>用同一個 Apple 帳號登入 App Store，到購買頁按「回復購買」。</p>
+<p>先確認 App Store 登入的是同一個 Apple 帳號。</p>
+<ol class="g">
+<li><b>1</b>在 DAYBOOT 按齒輪，點「訂閱」<div class="p a" aria-hidden="true"><div class="c"><span>刷卡記帳</span><u>▸</u></div><div class="c o"><span>訂閱</span><u>▸</u></div><div class="c"><span>授權</span><u>▸</u></div></div></li>
+<li><b>2</b>按最下面的「回復購買」<div class="p a" aria-hidden="true"><div class="c"><s style="--n:150px"></s></div><div class="c"><s style="--n:110px"></s></div><div class="c" style="border:0"><span class="o">回復購買</span></div></div></li>
+</ol>
 <h3>兩台裝置的內容不一樣</h3>
-<p>確認兩台登入同一個 iCloud 帳號，而且「設定」→ 你的名字 → iCloud →「雲碟」是打開的。</p>
+<p>兩台都要登入同一個 Apple 帳號，再各檢查一次：</p>
+<ol class="g">
+<li><b>1</b>「設定」→ 你的名字 → iCloud<div class="p" aria-hidden="true"><div class="c"><s style="--n:80px"></s></div><div class="c o"><span>iCloud</span><u>›</u></div><div class="c"><s style="--n:110px"></s></div></div></li>
+<li><b>2</b>點「雲碟」<div class="p" aria-hidden="true"><div class="c"><s style="--n:100px"></s></div><div class="c o"><span>雲碟</span><u>›</u></div><div class="c"><s style="--n:70px"></s></div></div></li>
+<li><b>3</b>打開「同步此iPhone」<div class="p" aria-hidden="true"><div class="c"><span>同步此iPhone</span><span class="t o"></span></div><div class="c"><s style="--n:120px"></s></div></div></li>
+</ol>
 </section>
 
 <section id="privacy">
